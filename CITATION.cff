@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use the Orphan Disease Venture & Translational Scout Agent Skill (SKILL.md) in autonomous research, venture diligence, or computational biology workflows, please cite it using this metadata."
+title: "Orphan Disease Venture & Translational Scout (SKILL.md): Agent Skill for Clonal JAK2 V617F+ Primary Myelofibrosis & Reversible Autoimmune Myelofibrosis"
+type: software
+authors:
+  - name: "Rare Disease Venture Atlas"
+    website: "https://rare-disease-atlas.github.io"
+version: "1.6.0"
+date-released: "2026-11-18"
+url: "https://rare-disease-atlas.github.io"
+repository-code: "https://github.com/rare-disease-atlas/orphan-disease-venture-scout-skill"
+repository-artifact: "https://huggingface.co/datasets/rare-disease-atlas/rare-disease-venture-atlas"
+abstract: >-
+  Zero-dependency portable Agent Skill (SKILL.md) for Claude Code, Cursor, Codex,
+  Gemini CLI, and Antigravity enabling citation-verified orphan disease venture
+  diligence, stateless hypothesis red-teaming (POST /api/stress-test), Hugging Face
+  Parquet molecular/clinical analytics (myelofibrosis_gene_signatures,
+  jak2_structural_pockets, myelofibrosis_clinical_trials), and MyelofibrosisBench-v1
+  evaluation—anchored on Clonal JAK2 V617F+ Primary Myelofibrosis (ORPHA:824, JH2
+  pseudokinase selectivity) and Reversible Autoimmune Myelofibrosis (AIMF, 74-80%
+  human marrow fibrosis resolution + IL-6/hepcidin iron axis).
+keywords:
+  - agent-skill
+  - myelofibrosis
+  - JAK2 V617F
+  - JH2 pseudokinase
+  - autoimmune myelofibrosis
+  - AIMF
+  - hepcidin
+  - orphan drug
+  - MyelofibrosisBench-v1
+  - model-context-protocol
+license:
+  - MIT
+  - CC-BY-4.0

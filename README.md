@@ -1,13 +1,16 @@
-# Orphan Disease Venture & Translational Scout (`SKILL.md` · `v1.6.0`)
+# Orphan Disease Venture & Translational Scout (`SKILL.md` · `v1.6.0` + Nectar Suite)
 
 Portable, zero-dependency Agent Skill (`SKILL.md`) compatible with **Claude.ai**, **Claude Code**, **Cursor**, **Codex**, **Gemini CLI**, and **Antigravity**.
 
-Equips AI research and coding agents to search and diligence **citation-verified orphan disease startup and translational blueprints**—anchored on **Paired Flagship Deep-Dives** in **Clonal `JAK2 V617F+` Primary Myelofibrosis (`jak2-myelofibrosis`)** and **Reversible `Autoimmune Myelofibrosis` (`autoimmune-myelofibrosis`, AIMF + Dual Transfusional & IL-6/Hepcidin Iron Overload)**, plus 4 comparative hematology/immunology cohorts and live federated diligence across all **7,000+ orphan diseases**.
+Equips AI research and coding agents to search, stress-test, and diligence **citation-verified orphan disease startup and translational blueprints**—anchored on **Paired Flagship Deep-Dives** in **Clonal `JAK2 V617F+` Primary Myelofibrosis (`jak2-myelofibrosis`)** and **Reversible `Autoimmune Myelofibrosis` (`autoimmune-myelofibrosis`, AIMF + Dual Transfusional & IL-6/Hepcidin Iron Overload)**, plus 4 comparative hematology/immunology cohorts and live federated diligence across all **7,000+ orphan diseases**.
 
 - **Live Web Dossier & `llms.txt`:** <https://rare-disease-atlas.github.io>
 - **Zero-Install Remote Streamable HTTP MCP (`2026-07-28`):** `https://api.rare-disease-atlas.workers.dev/mcp`
-- **SEP-1649 MCP Server Card & A2A Agent Card (`v1.6.0`):** <https://rare-disease-atlas.github.io/.well-known/mcp/server-card.json> · <https://rare-disease-atlas.github.io/.well-known/agent.json>
-- **Hugging Face Dataset (`CC-BY-4.0`, `v1.6.0`):** <https://huggingface.co/datasets/rare-disease-atlas/rare-disease-venture-atlas>
+- **Stateless Hypothesis Red-Team API (`POST`, Zero Auth):** `POST https://api.rare-disease-atlas.workers.dev/api/stress-test`
+- **SEP-1649 MCP Server Card, A2A Card & `x402` Free Manifest (`$0 USD`):** <https://rare-disease-atlas.github.io/.well-known/mcp/server-card.json> · <https://rare-disease-atlas.github.io/.well-known/agent.json> · <https://rare-disease-atlas.github.io/.well-known/x402.json>
+- **Hugging Face Dataset & 3 Parquet Tables (`CC-BY-4.0`):** <https://huggingface.co/datasets/rare-disease-atlas/rare-disease-venture-atlas> (`myelofibrosis_gene_signatures`, `jak2_structural_pockets`, `myelofibrosis_clinical_trials`)
+- **`MyelofibrosisBench-v1` & Open Computational Problems:** <https://rare-disease-atlas.github.io/benchmarks/myelofibrosis_bench.jsonl> · <https://rare-disease-atlas.github.io/open-problems.json>
+- **Daily Bio-Delta Wire (`Atom 1.0` & `JSON`) & Citation (`CFF 1.2.0`):** <https://api.rare-disease-atlas.workers.dev/atom.xml> · <https://api.rare-disease-atlas.workers.dev/feeds/bio-delta.json> · [`CITATION.cff`](CITATION.cff)
 - **Companion Zero-Dependency MCP Server (`v1.6.0`):** <https://github.com/rare-disease-atlas/orphan-disease-opportunity-mcp>
 
 ## Canonical `v1.6.0` Read-Verb MCP Tools (`readOnlyHint: true`)
@@ -18,6 +21,13 @@ Equips AI research and coding agents to search and diligence **citation-verified
 4. `get_validation_communities`
 5. `get_90_day_validation_plan` *(legacy alias: `generate_90_day_validation_plan`)*
 6. `search_any_orphan_indication` *(legacy alias: `analyze_any_orphan_indication`)*
+
+## Open Agent Nectar Suite Capabilities
+
+Agents loading `SKILL.md` can also directly:
+- **Stress-test any drug/diagnostic/venture hypothesis:** `POST https://api.rare-disease-atlas.workers.dev/api/stress-test`
+- **Query 3 molecular/clinical Parquet tables on Hugging Face:** `myelofibrosis_gene_signatures`, `jak2_structural_pockets`, and `myelofibrosis_clinical_trials` (`rare-disease-atlas/rare-disease-venture-atlas`)
+- **Run `MyelofibrosisBench-v1` (30 translational items) or tackle `/open-problems.json`:** `https://rare-disease-atlas.github.io/benchmarks/myelofibrosis_bench.jsonl` and `https://rare-disease-atlas.github.io/open-problems.json`
 
 ## Quick Installation
 
@@ -40,7 +50,8 @@ Zip this repository (or the `orphan-disease-venture-scout/` directory) and uploa
 ### Optional Zero-Dependency Python CLI Helper
 ```bash
 PYTHONDONTWRITEBYTECODE=1 python3 scripts/query_atlas.py --background computational-ai-bio --no-wet-lab
+PYTHONDONTWRITEBYTECODE=1 python3 scripts/query_atlas.py --stress-test "Mutant-selective JAK2 V617F JH2 PROTAC degrader"
 ```
 
-## License
-MIT License (code & skill instructions) · Dataset licensed under CC BY 4.0.
+## Citation & License
+Cite via [`CITATION.cff`](CITATION.cff) or [`codemeta.json`](codemeta.json). MIT License (code & skill instructions) · Dataset & benchmarks licensed under CC BY 4.0.

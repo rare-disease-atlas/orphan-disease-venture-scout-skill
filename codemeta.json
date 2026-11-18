@@ -1,0 +1,58 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "identifier": "https://github.com/rare-disease-atlas/orphan-disease-venture-scout-skill",
+  "name": "Orphan Disease Venture & Translational Scout (SKILL.md)",
+  "description": "Portable Agent Skill (SKILL.md) for Claude Code, Cursor, Codex, Gemini CLI, and Antigravity anchored on Clonal JAK2 V617F+ Primary Myelofibrosis (ORPHA:824, JH2 pseudokinase selectivity) and Reversible Autoimmune Myelofibrosis (AIMF + IL-6/hepcidin iron axis), integrating MCP v1.6.0 tools, stateless hypothesis stress-testing, MyelofibrosisBench-v1, and Hugging Face Parquet tables.",
+  "version": "1.6.0",
+  "dateCreated": "2026-11-15",
+  "datePublished": "2026-11-15",
+  "dateModified": "2026-11-18",
+  "developmentStatus": "active",
+  "isAccessibleForFree": true,
+  "license": [
+    "https://spdx.org/licenses/MIT.html",
+    "https://spdx.org/licenses/CC-BY-4.0.html"
+  ],
+  "url": "https://rare-disease-atlas.github.io",
+  "codeRepository": "https://github.com/rare-disease-atlas/orphan-disease-venture-scout-skill",
+  "downloadUrl": "https://huggingface.co/rare-disease-atlas/orphan-disease-venture-scout-skill",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "Rare Disease Venture Atlas",
+      "url": "https://rare-disease-atlas.github.io"
+    }
+  ],
+  "maintainer": [
+    {
+      "@type": "Organization",
+      "name": "Rare Disease Venture Atlas",
+      "url": "https://rare-disease-atlas.github.io"
+    }
+  ],
+  "programmingLanguage": [
+    "Markdown",
+    "Python"
+  ],
+  "runtimePlatform": "Python >=3.10",
+  "applicationCategory": "Bioinformatics & Autonomous Agent Skills",
+  "keywords": [
+    "agent-skill",
+    "myelofibrosis",
+    "JAK2 V617F",
+    "JH2 pseudokinase",
+    "autoimmune myelofibrosis",
+    "AIMF",
+    "hepcidin",
+    "orphan drug",
+    "MyelofibrosisBench-v1",
+    "Model Context Protocol"
+  ],
+  "relatedLink": [
+    "https://rare-disease-atlas.github.io",
+    "https://api.rare-disease-atlas.workers.dev/mcp",
+    "https://api.rare-disease-atlas.workers.dev/api/stress-test",
+    "https://huggingface.co/datasets/rare-disease-atlas/rare-disease-venture-atlas"
+  ]
+}

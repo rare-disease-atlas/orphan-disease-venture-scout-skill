@@ -1,6 +1,6 @@
 ---
 name: orphan-disease-venture-scout
-description: Evaluates high-tractability orphan disease startup, AI-bio, public-health RWE, and venture-philanthropy opportunities (v1.6.0), red-teams candidate hypotheses via POST /api/stress-test, queries 3 Myelofibrosis Hugging Face Parquet tables, and runs MyelofibrosisBench-v1—anchored on Paired Myelofibrosis Flagships (Clonal JAK2 V617F+ & Reversible Autoimmune Myelofibrosis AIMF) plus live 7,000-disease MCP diligence.
+description: Evaluates high-tractability orphan disease startup, AI-bio, public-health RWE, and venture-philanthropy opportunities (v1.6.0), red-teams candidate hypotheses via POST /api/stress-test, queries 3 Myelofibrosis Hugging Face Parquet tables, and runs MyelofibrosisBench-v1.1 (50 test + 5 dev via HF Datasets, lm-eval, Inspect AI, or POST /api/grade-benchmark)—anchored on Paired Myelofibrosis Flagships (Clonal JAK2 V617F+ & Reversible Autoimmune Myelofibrosis AIMF) plus live 7,000-disease MCP diligence.
 ---
 
 # Orphan Disease Venture & Translational Scout (`v1.6.0` + Open Agent Nectar Suite)
@@ -12,7 +12,7 @@ Helps founders, computational biologists, public-health researchers, and biotech
 - A user asks **what high-impact biotech, AI-bio, computational biology, or public-health problem/startup** to build—especially without a wet lab or with <$250K–$2.5M in initial capital.
 - A user wants to **stress-test or red-team a candidate drug target, allosteric binder/PROTAC, diagnostic algorithm, or orphan venture thesis** against clinical trial failure modes, `JH2` vs `JH1` selectivity traps, or `AIMF` vs Triple-Negative PMF pathology discordance.
 - A user wants to evaluate **rare/orphan disease unit economics** (FY2026 `$4,682,003` FDA PDUFA fee waiver, 7-year market exclusivity, 25% ODTC, `$100M–$158M` Rare Pediatric Disease PRV comps, venture-philanthropy SPVs, SBIR/STTR non-dilutive grant stacking).
-- A user or agent needs **structured molecular/clinical Parquet tables** (`myelofibrosis_gene_signatures`, `jak2_structural_pockets`, `myelofibrosis_clinical_trials`), **translational reasoning benchmarks (`MyelofibrosisBench-v1`)**, **open computational problems (`/open-problems.json`)**, or verified `NCBI GEO` / `RCSB PDB` / `ClinicalTrials.gov` accessions.
+- A user or agent needs **structured molecular/clinical Parquet tables** (`myelofibrosis_gene_signatures`, `jak2_structural_pockets`, `myelofibrosis_clinical_trials`), **translational reasoning benchmarks (`MyelofibrosisBench-v1.1` — 50 test + 5 dev items with `lm-eval`, `Inspect AI`, and `POST /api/grade-benchmark`)**, **open computational problems (`/open-problems.json`)**, or verified `NCBI GEO` / `RCSB PDB` / `ClinicalTrials.gov` accessions.
 
 ## Instructions & Canonical `v1.6.0` Read-Verb MCP Workflow
 
@@ -50,13 +50,16 @@ Helps founders, computational biologists, public-health researchers, and biotech
      - `myelofibrosis_gene_signatures` — Single-cell & stromal transcriptional signatures across `GSE144568`, `GSE122198`, `GSE156644`, `GSE226340`, and resolving `AIMF` vs persistent `PMF` axes.
      - `jak2_structural_pockets` — Structural pocket coordinates, selectivity residues, and PDB metadata comparing `JAK2 V617F` `JH2` (`4FVR`, `6E2Q`, `8BAK`, `8EX2`) against wild-type `JH2`/`JH1` (`4FVP`).
      - `myelofibrosis_clinical_trials` — Curated clinical trial matrix (`NCT06313593` `INCB160058`, `NCT06343805` `AJ1-11095`, `NCT04576156` `IMpactMF`, `NCT04562389` `SENTRY`, `SVR35`/`TSS50`/`VAF` endpoints & failure modes).
-    - **C. Query Molecular Micro-APIs, Clinical Catalyst Calendar, `MyelofibrosisBench-v1` Leaderboard & Daily Bio-Delta Wire:**
+    - **C. Query Molecular Micro-APIs, Clinical Catalyst Calendar, `MyelofibrosisBench-v1.1` Hub & Daily Bio-Delta Wire:**
       - **Queryable Molecular & Comparison Micro-APIs (`GET`, Zero Auth, `$0 USD`):**
         - Gene Signatures: `GET https://api.rare-disease-atlas.workers.dev/api/gene?symbol=JAK2&cohort=&compartment=&q=`
         - Structural Pockets: `GET https://api.rare-disease-atlas.workers.dev/api/pocket?pdb=4FVR&domain=JH2&target=&q=`
         - Paired Cohort Comparison: `GET https://api.rare-disease-atlas.workers.dev/api/compare?a=jak2-myelofibrosis&b=autoimmune-myelofibrosis`
       - **Subscribable Clinical Catalyst Calendar (`JSON` & `.ics`):** `https://api.rare-disease-atlas.workers.dev/feeds/catalysts.json` · `https://api.rare-disease-atlas.workers.dev/feeds/myelofibrosis-catalysts.ics`
-      - **30-Item Translational Benchmark (`MyelofibrosisBench-v1`) + Live Leaderboard:** `https://rare-disease-atlas.github.io/benchmarks/leaderboard.html` · `https://api.rare-disease-atlas.workers.dev/api/leaderboard.json` · `https://rare-disease-atlas.github.io/benchmarks/myelofibrosis_bench.jsonl`
+      - **`MyelofibrosisBench-v1.1` (50 Test + 5 Dev Translational Benchmark, Interactive Traps Quiz & Zero-Install Grader):**
+        - Interactive Quiz & Live Leaderboard: `https://rare-disease-atlas.github.io/benchmarks/leaderboard.html` · `GET https://api.rare-disease-atlas.workers.dev/api/leaderboard.json`
+        - Zero-Install HTTP Grader: `GET/POST https://api.rare-disease-atlas.workers.dev/api/grade-benchmark`
+        - Hugging Face Dataset & `lm-eval` / `Inspect AI` Harness: `https://huggingface.co/datasets/rare-disease-atlas/MyelofibrosisBench` · `https://github.com/rare-disease-atlas/myelofibrosis-bench` · `https://rare-disease-atlas.github.io/benchmarks/myelofibrosis_bench.jsonl`
       - **Open Computational Problems:** `https://rare-disease-atlas.github.io/open-problems.json`
       - **Daily Bio-Delta Wire (`Atom 1.0` & `JSON`):** `https://api.rare-disease-atlas.workers.dev/atom.xml` · `https://api.rare-disease-atlas.workers.dev/feeds/bio-delta.json`
       - **Citation & Free Public-Good Metadata:** `https://rare-disease-atlas.github.io/CITATION.cff` · `https://rare-disease-atlas.github.io/.well-known/x402.json`
@@ -76,7 +79,7 @@ Helps founders, computational biologists, public-health researchers, and biotech
 **Expected Workflow:**
 1. Call `search_founder_opportunities(background="computational-ai-bio", capital_tier="bootstrapped-grant", wet_lab_required=False)` and `get_disease_case_study(disease_id="jak2-myelofibrosis")` + `get_disease_case_study(disease_id="autoimmune-myelofibrosis")`.
 2. Inspect `jak2_structural_pockets` and `myelofibrosis_gene_signatures` on Hugging Face (`rare-disease-atlas/rare-disease-venture-atlas`), then call `POST https://api.rare-disease-atlas.workers.dev/api/stress-test` to red-team `[AI-BIO-01]` (*Mutant-Selective `JAK2 V617F` JH2 Allosteric PROTAC Degrader*) and `[AI-BIO-04]` (*Subtractive Spatial/scRNA-seq Fibrosis Reversal*).
-3. Call `get_90_day_validation_plan` and `list_non_dilutive_grants` to deliver a 30/60/90-day validation budget, NCI Phase I SBIR + MPNRF grant stack, and `MyelofibrosisBench-v1` / `/open-problems.json` evaluation links.
+3. Call `get_90_day_validation_plan` and `list_non_dilutive_grants` to deliver a 30/60/90-day validation budget, NCI Phase I SBIR + MPNRF grant stack, and `MyelofibrosisBench-v1.1` (`POST /api/grade-benchmark`, `rare-disease-atlas/MyelofibrosisBench`) / `/open-problems.json` evaluation links.
 
 ### Example 2: MPH / Clinical Informatics Founder or Arbitrary Rare Disease Query
 **User Prompt:** *"Compare diagnostic software wedges in Autoimmune Myelofibrosis vs VEXAS syndrome, or evaluate Duchenne muscular dystrophy."*

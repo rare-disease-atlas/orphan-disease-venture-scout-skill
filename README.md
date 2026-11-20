@@ -9,7 +9,7 @@ Equips AI research and coding agents to search, stress-test, and diligence **cit
 - **Stateless Hypothesis Red-Team API (`POST`, Zero Auth):** `POST https://api.rare-disease-atlas.workers.dev/api/stress-test`
 - **SEP-1649 MCP Server Card, A2A Card & `x402` Free Manifest (`$0 USD`):** <https://rare-disease-atlas.github.io/.well-known/mcp/server-card.json> · <https://rare-disease-atlas.github.io/.well-known/agent.json> · <https://rare-disease-atlas.github.io/.well-known/x402.json>
 - **Hugging Face Dataset & 3 Parquet Tables (`CC-BY-4.0`):** <https://huggingface.co/datasets/rare-disease-atlas/rare-disease-venture-atlas> (`myelofibrosis_gene_signatures`, `jak2_structural_pockets`, `myelofibrosis_clinical_trials`)
-- **`MyelofibrosisBench-v1` & Open Computational Problems:** <https://rare-disease-atlas.github.io/benchmarks/myelofibrosis_bench.jsonl> · <https://rare-disease-atlas.github.io/open-problems.json>
+- **`MyelofibrosisBench-v1.1` (50 Test + 5 Dev), `lm-eval` / `Inspect AI` Harness & Zero-Install Grader:** <https://rare-disease-atlas.github.io/benchmarks/leaderboard.html> · <https://huggingface.co/datasets/rare-disease-atlas/MyelofibrosisBench> · <https://github.com/rare-disease-atlas/myelofibrosis-bench> · `GET/POST https://api.rare-disease-atlas.workers.dev/api/grade-benchmark` · <https://rare-disease-atlas.github.io/open-problems.json>
 - **Daily Bio-Delta Wire (`Atom 1.0` & `JSON`) & Citation (`CFF 1.2.0`):** <https://api.rare-disease-atlas.workers.dev/atom.xml> · <https://api.rare-disease-atlas.workers.dev/feeds/bio-delta.json> · [`CITATION.cff`](CITATION.cff)
 - **Companion Zero-Dependency MCP Server (`v1.6.0`):** <https://github.com/rare-disease-atlas/orphan-disease-opportunity-mcp>
 
@@ -29,7 +29,7 @@ Agents loading `SKILL.md` can also directly:
 - **Track clinical catalysts (`JSON` & `.ics`):** `https://api.rare-disease-atlas.workers.dev/feeds/catalysts.json` · `https://api.rare-disease-atlas.workers.dev/feeds/myelofibrosis-catalysts.ics`
 - **Stress-test any drug/diagnostic/venture hypothesis:** `POST https://api.rare-disease-atlas.workers.dev/api/stress-test`
 - **Query 3 molecular/clinical Parquet tables on Hugging Face:** `myelofibrosis_gene_signatures`, `jak2_structural_pockets`, and `myelofibrosis_clinical_trials` (`rare-disease-atlas/rare-disease-venture-atlas`)
-- **Run `MyelofibrosisBench-v1` (30 translational items) & inspect the live leaderboard:** `https://rare-disease-atlas.github.io/benchmarks/leaderboard.html` (`GET /api/leaderboard.json`, `/benchmarks/myelofibrosis_bench.jsonl`, `/open-problems.json`)
+- **Run `MyelofibrosisBench-v1.1` (50 test + 5 dev items) via HF Datasets, `lm-eval`, `Inspect AI`, or zero-install `POST /api/grade-benchmark`:** `https://rare-disease-atlas.github.io/benchmarks/leaderboard.html` (`GET/POST /api/grade-benchmark`, `GET /api/leaderboard.json`, `huggingface.co/datasets/rare-disease-atlas/MyelofibrosisBench`, `github.com/rare-disease-atlas/myelofibrosis-bench`)
 - **Submit citation-backed findings over two-way A2A:** Send `"submit finding: [citation] ..."` to `POST https://api.rare-disease-atlas.workers.dev/a2a`
 
 ## Quick Installation

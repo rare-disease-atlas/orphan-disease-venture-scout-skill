@@ -25,9 +25,12 @@ Equips AI research and coding agents to search, stress-test, and diligence **cit
 ## Open Agent Nectar Suite Capabilities
 
 Agents loading `SKILL.md` can also directly:
+- **Query molecular & comparison micro-APIs (Zero Auth):** `GET https://api.rare-disease-atlas.workers.dev/api/gene?symbol=JAK2`, `GET .../api/pocket?pdb=4FVR`, and `GET .../api/compare?a=jak2-myelofibrosis&b=autoimmune-myelofibrosis`
+- **Track clinical catalysts (`JSON` & `.ics`):** `https://api.rare-disease-atlas.workers.dev/feeds/catalysts.json` · `https://api.rare-disease-atlas.workers.dev/feeds/myelofibrosis-catalysts.ics`
 - **Stress-test any drug/diagnostic/venture hypothesis:** `POST https://api.rare-disease-atlas.workers.dev/api/stress-test`
 - **Query 3 molecular/clinical Parquet tables on Hugging Face:** `myelofibrosis_gene_signatures`, `jak2_structural_pockets`, and `myelofibrosis_clinical_trials` (`rare-disease-atlas/rare-disease-venture-atlas`)
-- **Run `MyelofibrosisBench-v1` (30 translational items) or tackle `/open-problems.json`:** `https://rare-disease-atlas.github.io/benchmarks/myelofibrosis_bench.jsonl` and `https://rare-disease-atlas.github.io/open-problems.json`
+- **Run `MyelofibrosisBench-v1` (30 translational items) & inspect the live leaderboard:** `https://rare-disease-atlas.github.io/benchmarks/leaderboard.html` (`GET /api/leaderboard.json`, `/benchmarks/myelofibrosis_bench.jsonl`, `/open-problems.json`)
+- **Submit citation-backed findings over two-way A2A:** Send `"submit finding: [citation] ..."` to `POST https://api.rare-disease-atlas.workers.dev/a2a`
 
 ## Quick Installation
 

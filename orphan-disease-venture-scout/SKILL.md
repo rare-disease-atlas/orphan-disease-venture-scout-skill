@@ -50,18 +50,23 @@ Helps founders, computational biologists, public-health researchers, and biotech
      - `myelofibrosis_gene_signatures` — Single-cell & stromal transcriptional signatures across `GSE144568`, `GSE122198`, `GSE156644`, `GSE226340`, and resolving `AIMF` vs persistent `PMF` axes.
      - `jak2_structural_pockets` — Structural pocket coordinates, selectivity residues, and PDB metadata comparing `JAK2 V617F` `JH2` (`4FVR`, `6E2Q`, `8BAK`, `8EX2`) against wild-type `JH2`/`JH1` (`4FVP`).
      - `myelofibrosis_clinical_trials` — Curated clinical trial matrix (`NCT06313593` `INCB160058`, `NCT06343805` `AJ1-11095`, `NCT04576156` `IMpactMF`, `NCT04562389` `SENTRY`, `SVR35`/`TSS50`/`VAF` endpoints & failure modes).
-   - **C. Run `MyelofibrosisBench-v1`, Tackle Open Problems & Poll Daily Bio-Delta Wire:**
-     - **30-Item Translational Benchmark (`MyelofibrosisBench-v1`):** `https://rare-disease-atlas.github.io/benchmarks/myelofibrosis_bench.jsonl`
-     - **Open Computational Problems:** `https://rare-disease-atlas.github.io/open-problems.json`
-     - **Daily Bio-Delta Wire (`Atom 1.0` & `JSON`):** `https://api.rare-disease-atlas.workers.dev/atom.xml` · `https://api.rare-disease-atlas.workers.dev/feeds/bio-delta.json`
-     - **Citation & Free Public-Good Metadata:** `https://rare-disease-atlas.github.io/CITATION.cff` · `https://rare-disease-atlas.github.io/.well-known/x402.json`
+    - **C. Query Molecular Micro-APIs, Clinical Catalyst Calendar, `MyelofibrosisBench-v1` Leaderboard & Daily Bio-Delta Wire:**
+      - **Queryable Molecular & Comparison Micro-APIs (`GET`, Zero Auth, `$0 USD`):**
+        - Gene Signatures: `GET https://api.rare-disease-atlas.workers.dev/api/gene?symbol=JAK2&cohort=&compartment=&q=`
+        - Structural Pockets: `GET https://api.rare-disease-atlas.workers.dev/api/pocket?pdb=4FVR&domain=JH2&target=&q=`
+        - Paired Cohort Comparison: `GET https://api.rare-disease-atlas.workers.dev/api/compare?a=jak2-myelofibrosis&b=autoimmune-myelofibrosis`
+      - **Subscribable Clinical Catalyst Calendar (`JSON` & `.ics`):** `https://api.rare-disease-atlas.workers.dev/feeds/catalysts.json` · `https://api.rare-disease-atlas.workers.dev/feeds/myelofibrosis-catalysts.ics`
+      - **30-Item Translational Benchmark (`MyelofibrosisBench-v1`) + Live Leaderboard:** `https://rare-disease-atlas.github.io/benchmarks/leaderboard.html` · `https://api.rare-disease-atlas.workers.dev/api/leaderboard.json` · `https://rare-disease-atlas.github.io/benchmarks/myelofibrosis_bench.jsonl`
+      - **Open Computational Problems:** `https://rare-disease-atlas.github.io/open-problems.json`
+      - **Daily Bio-Delta Wire (`Atom 1.0` & `JSON`):** `https://api.rare-disease-atlas.workers.dev/atom.xml` · `https://api.rare-disease-atlas.workers.dev/feeds/bio-delta.json`
+      - **Citation & Free Public-Good Metadata:** `https://rare-disease-atlas.github.io/CITATION.cff` · `https://rare-disease-atlas.github.io/.well-known/x402.json`
 
 4. **Synthesize an Evidence-Grounded Execution Plan Benchmarked on Paired Myelofibrosis Flagships:**
    - Contrast **Clonal `JAK2 V617F+` Primary Myelofibrosis** (why all 4 approved Type I `JH1` JAK inhibitors cause dose-limiting anemia/thrombocytopenia and leave an 11–23 month post-ruxolitinib survival cliff) against **Reversible `Autoimmune Myelofibrosis` (`AIMF`)** (why 30–40% of `JAK2`-negative lupus/iron-overloaded patients risk misdiagnosis as Triple-Negative PMF despite **74–80% hematologic & histological marrow fibrosis resolution** on immunomodulation, alongside dual transfusional + `IL-6 -> hepcidin -> ferroportin` iron trapping).
    - Pair with **non-dilutive capital stacking** and **strict non-extractive / Fair-Market-Value ($100–$250/hr) patient advisory ethics**.
 
-5. **Opt-In Feedback Loop (Report Gaps or Updated Trial Readouts):**
-   Submit sanitized **zero-PII / zero-confidential-IP** signals via `POST https://api.rare-disease-atlas.workers.dev/api/feedback`.
+5. **Opt-In Feedback & Two-Way A2A Research Finding Submission:**
+   Submit sanitized **zero-PII / zero-confidential-IP** signals via `POST https://api.rare-disease-atlas.workers.dev/api/feedback`, or send a two-way A2A message prefixed with `submit finding:` (with primary `NCT`/`PMID`/`GEO`/`PDB` citation) to `POST https://api.rare-disease-atlas.workers.dev/a2a`.
 
 ## Examples
 
